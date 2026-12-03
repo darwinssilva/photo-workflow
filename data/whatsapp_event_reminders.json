@@ -8,6 +8,15 @@
     "status": "skipped_missing_phone",
     "recorded_at": "2026-09-03T12:28:20Z"
   },
+  "lembre_ensaio:1ilu21uuu60j8utaj7is62ivl4_20261204:2026-12-04": {
+    "google_event_id": "1ilu21uuu60j8utaj7is62ivl4_20261204",
+    "summary": "Aniversário de Preparativos aniversário Stella",
+    "starts_at": "2026-12-04T00:00:00+00:00",
+    "reminder_date": "2026-12-03",
+    "target_event_date": "2026-12-04",
+    "status": "skipped_missing_phone",
+    "recorded_at": "2026-12-03T12:22:28Z"
+  },
   "lembre_ensaio:1ss8c88pneaqslrl5j7rk7he9c:2026-09-22": {
     "google_event_id": "1ss8c88pneaqslrl5j7rk7he9c",
     "summary": "Agenda fechada (exames)",
@@ -79,6 +88,15 @@
     "target_event_date": "2026-09-03",
     "status": "skipped_missing_phone",
     "recorded_at": "2026-09-02T21:21:58Z"
+  },
+  "lembre_ensaio:775gkriu9bjrtvkvkpjkq52akc:2026-12-04": {
+    "google_event_id": "775gkriu9bjrtvkvkpjkq52akc",
+    "summary": "Preparativos Aniversário Stella",
+    "starts_at": "2026-12-04T01:00:00-03:00",
+    "reminder_date": "2026-12-03",
+    "target_event_date": "2026-12-04",
+    "status": "skipped_missing_phone",
+    "recorded_at": "2026-12-03T12:22:28Z"
   },
   "lembre_ensaio:cgs6coj46os30b9ichi6ab9kcgom4bb168sm8bb5c8o36d3268r62e1gco:2026-09-19": {
     "google_event_id": "cgs6coj46os30b9ichi6ab9kcgom4bb168sm8bb5c8o36d3268r62e1gco",
