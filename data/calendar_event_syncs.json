@@ -742,7 +742,8 @@
     "synced_at": "2026-12-01T17:36:10Z",
     "email_skipped_at": "2026-12-01T17:36:10Z",
     "email_skip_reason": "missing_client_email",
-    "email_skipped_fingerprint": "275ca6972748ec303f260d22d9cc132d50c8cb5ee3a07f8d6820df60fd2f314e"
+    "email_skipped_fingerprint": "275ca6972748ec303f260d22d9cc132d50c8cb5ee3a07f8d6820df60fd2f314e",
+    "archived_at": "2026-12-04T09:21:09Z"
   },
   "7d3vom49jj320uhdb7agkv50ko": {
     "google_event_id": "7d3vom49jj320uhdb7agkv50ko",
@@ -1049,6 +1050,19 @@
     "description": "Nome: Thais de Oliveira\nModelo: Manuela\nData Nascimento: 18/03/2026\nEmail: thaisoliveira212009@hotmail.com\nTelefone: (11)98263-8489\nTipo: \nReferencias: 6 Meses - tema panela/legumes e frutas\nPagar no dia - 150,00",
     "fingerprint": "0dbe775fc4e2a5e4694af192270dea781fb44148e87581295e9922b146941a8a",
     "synced_at": "2026-09-15T22:02:16Z"
+  },
+  "c4pmachhc8pj6b9m64rj8b9kc9i38b9oc8qm8b9j6gomachl70pjcdr570": {
+    "google_event_id": "c4pmachhc8pj6b9m64rj8b9kc9i38b9oc8qm8b9j6gomachl70pjcdr570",
+    "trello_card_id": "6b11e99894c71f22db92c3b5",
+    "trello_card_url": "https://trello.com/c/fSdtHVSs",
+    "summary": "Exclusivo - Mateus (resp. Vanessa)",
+    "starts_at": "2026-12-04T15:00:00-03:00",
+    "description": "Nome da mãe: Vanessa Teixeira \nData de nascimento: 07/06/1997\nCPF: 4648270088\nE-mail: vanessa.lst@icloud.com\nCelular: 11958726640\nRede social: @van.Teixeira_ @Marvin_personal\nNome do bebê: Mateus\nData de nascimento do bebê: 15/11/2026\n\nCenários: poses (acessórios de academia), detalhes e futebol (Palmeiras)",
+    "fingerprint": "2f60c8121b93bb62df442b6cdfbd51e25eefd120a8d7c9f4a572f12a161d8a14",
+    "synced_at": "2026-12-04T09:21:12Z",
+    "email_skipped_at": "2026-12-04T09:21:12Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "2f60c8121b93bb62df442b6cdfbd51e25eefd120a8d7c9f4a572f12a161d8a14"
   },
   "c8o66p1i6kpj0b9icpi6cb9k6op30bb26srj8b9p6tj64or261h34oj6ck": {
     "google_event_id": "c8o66p1i6kpj0b9icpi6cb9k6op30bb26srj8b9p6tj64or261h34oj6ck",
