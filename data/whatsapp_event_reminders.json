@@ -152,6 +152,15 @@
     "status": "skipped_missing_phone",
     "recorded_at": "2026-10-04T14:02:32Z"
   },
+  "lembre_ensaio:mom9d9djcblnhel1sea86u6fic:2026-12-07": {
+    "google_event_id": "mom9d9djcblnhel1sea86u6fic",
+    "summary": "Aniversário Stella",
+    "starts_at": "2026-12-07T01:00:00-03:00",
+    "reminder_date": "2026-12-06",
+    "target_event_date": "2026-12-07",
+    "status": "skipped_missing_phone",
+    "recorded_at": "2026-12-06T12:15:08Z"
+  },
   "lembre_ensaio:nsrqm5g3eqqpm6l06ontsqs650:2026-08-20": {
     "google_event_id": "nsrqm5g3eqqpm6l06ontsqs650",
     "summary": "Acompanhamento Rafaela (Letícia)",
