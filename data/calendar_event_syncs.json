@@ -396,13 +396,10 @@
     "trello_card_id": "6b141298f808bfa32f800e35",
     "trello_card_url": "https://trello.com/c/8Lj6vm5F",
     "summary": "Prata DOMICÍLIO- Yan (resp. Lethicia)",
-    "starts_at": "2026-12-10T10:00:00-03:00",
-    "description": "Nome da mãe: Lethicia Ambrósio\nData de nascimento: 11/08/1992\nCPF: 399.323.798-67\nE-mail: Leambrosio1@gmail.com\nCelular: 11 930094442\nRede social: @leeambrosio2\nNome do bebê: Yan\nData de nascimento do bebê: 30/11/2026\n\nCenários: Natal",
-    "fingerprint": "34ad09d3b70209593eb2d49bcb859644b9ff2d3569ab049c5632e8160e36c8a2",
-    "synced_at": "2026-12-05T21:18:52Z",
-    "email_skipped_at": "2026-12-05T21:18:52Z",
-    "email_skip_reason": "reused_existing_card",
-    "email_skipped_fingerprint": "34ad09d3b70209593eb2d49bcb859644b9ff2d3569ab049c5632e8160e36c8a2"
+    "starts_at": "2026-12-15T16:00:00-03:00",
+    "description": "Nome da mãe: Lethicia Ambrósio\nData de nascimento: 11/08/1992\nCPF: 399.323.798-67\nE-mail: Leambrosio1@gmail.com\nCelular: 11 930094442\nRede social: @leeambrosio2\nNome do bebê: Yan\nData de nascimento do bebê: 30/11/2026\n\nCenários: Natal e futebol Santos\n\nEndereço: Rua Evaristo Luz 58- casa 7\nChácara Belezinho",
+    "fingerprint": "d1b9d592325a5382de737b6bc6cc0d178704b465949a9ff156ba41d8876c0021",
+    "synced_at": "2026-12-07T21:18:58Z"
   },
   "60r6cob6cgoj0b9h6opj2b9k6os30bb165i3ib9p68smcd1jccq34cb670": {
     "google_event_id": "60r6cob6cgoj0b9h6opj2b9k6os30bb165i3ib9p68smcd1jccq34cb670",
@@ -598,6 +595,19 @@
     "email_skip_reason": "missing_client_email",
     "email_skipped_fingerprint": "30766ac93a7818c0f3f89de6b42becbec886e66ab5b5d2f5db2b34a6339ccc89"
   },
+  "6oqj4cho6tim2b9mc8p62b9k71h3ab9pcphm2b9j6ti64c9n70rm8pb6cc": {
+    "google_event_id": "6oqj4cho6tim2b9mc8p62b9k71h3ab9pcphm2b9j6ti64c9n70rm8pb6cc",
+    "trello_card_id": "6b171971c6c0a44c46d4d233",
+    "trello_card_url": "https://trello.com/c/ZvE8t4do",
+    "summary": "Prata - Miguel Henrique (resp. Patricia)",
+    "starts_at": "2026-12-09T15:00:00-03:00",
+    "description": "Nome da mãe: Patrícia Nascimento Pereira \nData de nascimento: 30/01/1991\nCPF: 41099416876\nE-mail:Patty.nascimento2019@outlook.com\nCelular: 11984825292\nRede social: @patty_nascimento24\nNome do bebê: Miguel Henrique Pereira Sampaio \nData de nascimento do bebê: 13/10/2026\n\nCenários: Harry Potter e Lua",
+    "fingerprint": "70f008d4043eeeaac1995f368790db16a7e46d71c935ae1b90b3ab29416cae81",
+    "synced_at": "2026-12-07T21:18:52Z",
+    "email_skipped_at": "2026-12-07T21:18:52Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "70f008d4043eeeaac1995f368790db16a7e46d71c935ae1b90b3ab29416cae81"
+  },
   "6qvkoouk0jvd5h5ifg5eum8rmk": {
     "google_event_id": "6qvkoouk0jvd5h5ifg5eum8rmk",
     "trello_card_id": "6acf756722dccaae304195c7",
@@ -660,6 +670,19 @@
     "email_skipped_at": "2026-08-04T21:43:07Z",
     "email_skip_reason": "missing_client_email",
     "email_skipped_fingerprint": "a22a8d5610fe6af05650f67c52c062c54f26f474e9a96c74d40c2a5d6ee68458"
+  },
+  "71gmad1g70om6b9k74qjib9kc9ij2b9o69h66bb271im8oj3clhjgdb3cg": {
+    "google_event_id": "71gmad1g70om6b9k74qjib9kc9ij2b9o69h66bb271im8oj3clhjgdb3cg",
+    "trello_card_id": "6b171dd04ff6a2b6f1d8774b",
+    "trello_card_url": "https://trello.com/c/rEgD6z9N",
+    "summary": "Prata - Matteo (resp. Izabela)",
+    "starts_at": "2026-12-28T11:00:00-03:00",
+    "description": "Izabela Destri\n22/08/1990\n378.787.968-40\n11 94146-7436\n@izadestri\nMatteo Destri \nData a definir com obstetra",
+    "fingerprint": "b1a7bea98325a9761f0c1da996469a4c73c1b88d6761c28ef8b992e4f162ee69",
+    "synced_at": "2026-12-07T21:19:03Z",
+    "email_skipped_at": "2026-12-07T21:19:03Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "b1a7bea98325a9761f0c1da996469a4c73c1b88d6761c28ef8b992e4f162ee69"
   },
   "72d4tmeim5p4hos27sl6gnhc80": {
     "google_event_id": "72d4tmeim5p4hos27sl6gnhc80",
@@ -964,10 +987,10 @@
     "trello_card_id": "6a63b6a175dbc4f7112d084c",
     "trello_card_url": "https://trello.com/c/6xfFSB2t",
     "summary": "Bronze - Esther - Nasc. 10/12/2026 (Responsável: Quesia Carina)",
-    "starts_at": "2026-12-15T12:00:00-03:00",
+    "starts_at": "2026-12-28T16:00:00-03:00",
     "description": "Nome: Quesia Carina\nModelo: Esther\nData Nascimento: 10/12/2026\nEmail: Quesia_sousa01@outlook.com\nTelefone: 11985207414\nTipo: Bronze\nReferencias: Ainda vai escolher\n\n** Já está pago\n\nOrigem: Google Forms",
-    "fingerprint": "06bf4a66feb1b69f58427c7617f9e317a072c75997a37683afe4ebcd4c76f5af",
-    "synced_at": "2026-08-20T09:49:07Z"
+    "fingerprint": "4de5807b8318a4898bedfd932b0063fe4295d22c9b8b44ca6423d6506d1217cb",
+    "synced_at": "2026-12-07T21:19:03Z"
   },
   "b2v41p7hfal6fft13fulhii2es": {
     "google_event_id": "b2v41p7hfal6fft13fulhii2es",
@@ -1140,6 +1163,19 @@
     "email_skip_reason": "missing_client_email",
     "email_skipped_fingerprint": "4893ebe5cb7861e2a82cd215745e9101df29a8f4d9a26d12a1ce4462c6594ee0"
   },
+  "c9ijid326koj6bb66gpmab9kcoq30b9ocgqj0bb268s66e9p69j3gohoc4": {
+    "google_event_id": "c9ijid326koj6bb66gpmab9kcoq30b9ocgqj0bb268s66e9p69j3gohoc4",
+    "trello_card_id": "6b171ead526b42612eb5fca0",
+    "trello_card_url": "https://trello.com/c/WDQtlOfF",
+    "summary": "Prata - Gabriel (resp. DANI)",
+    "starts_at": "2026-12-15T10:00:00-03:00",
+    "description": "Nome da mãe: Danielle Combertino\nData de nascimento: 29/08/1998\nCPF: 47684559800\nE-mail: daniellecombertino@gmail.com \nCelular: 11963252766\nRede social: @danicrivoi\nNome do bebê: Gabriel\nData de nascimento do bebê: 03/12/2026",
+    "fingerprint": "2d23d522e2a3b46190d17dbb112f67623188b2e82bfe7a71bc5c932464282e76",
+    "synced_at": "2026-12-07T21:18:57Z",
+    "email_skipped_at": "2026-12-07T21:18:57Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "2d23d522e2a3b46190d17dbb112f67623188b2e82bfe7a71bc5c932464282e76"
+  },
   "ccjcj27n6o25uukghcetf471b0": {
     "google_event_id": "ccjcj27n6o25uukghcetf471b0",
     "trello_card_id": "6ad7b7c39e0c28680310a063",
@@ -1165,6 +1201,19 @@
     "email_skipped_at": "2026-12-02T21:23:57Z",
     "email_skip_reason": "reused_existing_card",
     "email_skipped_fingerprint": "b838b837853cb6f0409c0c93af403e18a3c73bc8173bd169772ff7b8c96b503f"
+  },
+  "ccrjgo9h6gs62b9j6kq3ib9kc4r3cbb1cgs3abb465i62ohl70o32phlc4": {
+    "google_event_id": "ccrjgo9h6gs62b9j6kq3ib9kc4r3cbb1cgs3abb465i62ohl70o32phlc4",
+    "trello_card_id": "6b17147192a89c018707968c",
+    "trello_card_url": "https://trello.com/c/rS2xTwOX",
+    "summary": "Prata - Júlia (resp. Carla)",
+    "starts_at": "2026-12-11T17:00:00-03:00",
+    "description": "Carla Isabelle Silva\n17/08/1994\n437.466.438-64\ncarlaisasilva17@gmail.com\n(11)98339-6854\n@carlaisasillva\nJúlia Silva Gonçalves \n10/11/2026",
+    "fingerprint": "bbbfe3965bd8e9c70bf5a185d70598ae22f318577f5a247135f12e0a56697b72",
+    "synced_at": "2026-12-07T21:18:55Z",
+    "email_skipped_at": "2026-12-07T21:18:55Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "bbbfe3965bd8e9c70bf5a185d70598ae22f318577f5a247135f12e0a56697b72"
   },
   "ccsj4dhocor68b9g6opj8b9k6ti64bb2ccs3ebb2c4r3iob561gm4phpc8": {
     "google_event_id": "ccsj4dhocor68b9g6opj8b9k6ti64bb2ccs3ebb2c4r3iob561gm4phpc8",
@@ -1263,12 +1312,9 @@
     "trello_card_url": "https://trello.com/c/AC8tk0KE",
     "summary": "Prata - Cecília Helena (resp. Stela)",
     "starts_at": "2026-12-07T19:00:00-03:00",
-    "description": "Nome da mãe: Stela Silva Rosa Oliveira \nData de nascimento: 27/05/1999\nCPF: 47036248858\nE-mail: Stelasrosa70@outlook.com\nCelular: 11947544472 \nRede social: @Stellasr_\nNome do bebê: Cecília Helena \nData de nascimento do bebê: 09/11/2026\n\nCenários: Natal",
-    "fingerprint": "caea4d14ab8ea7097c2f782d6a00b0dcf7a6c12264c00945654b334ec693ff23",
-    "synced_at": "2026-12-05T21:18:50Z",
-    "email_skipped_at": "2026-12-05T21:18:50Z",
-    "email_skip_reason": "reused_existing_card",
-    "email_skipped_fingerprint": "caea4d14ab8ea7097c2f782d6a00b0dcf7a6c12264c00945654b334ec693ff23"
+    "description": "Nome da mãe: Stela Silva Rosa Oliveira \nData de nascimento: 27/05/1999\nCPF: 47036248858\nE-mail: Stelasrosa70@outlook.com\nCelular: 11947544472 \nRede social: @Stellasr_\nNome do bebê: Cecília Helena \nData de nascimento do bebê: 09/11/2026\n\nCenários: Natal + Arco Floral",
+    "fingerprint": "c8c91cd5ac1148145949c2aa26d43230cbb8be2af562029d92082445cfe130f9",
+    "synced_at": "2026-12-07T21:18:49Z"
   },
   "cjomqu7a2353c7327uiehjvjq4": {
     "google_event_id": "cjomqu7a2353c7327uiehjvjq4",
@@ -2296,6 +2342,19 @@
     "email_skip_reason": "reused_existing_card",
     "email_skipped_fingerprint": "340792d6ae1a0ef4fa310710ad8e0e061871d698be06525aa9b70ddd0114aada"
   },
+  "osfgs76bv0lfaam8roapmeoud8": {
+    "google_event_id": "osfgs76bv0lfaam8roapmeoud8",
+    "trello_card_id": "6b170a488f12311e428d08af",
+    "trello_card_url": "https://trello.com/c/lF2yY5LT",
+    "summary": "Recesso Natal",
+    "starts_at": "2026-12-23T06:00:00-03:00",
+    "description": "",
+    "fingerprint": "708cb28ac12ee578fa26c2b2c756e23a33a4045d4b9be7f3aa7ec8f4ce2634b2",
+    "synced_at": "2026-12-07T21:19:01Z",
+    "email_skipped_at": "2026-12-07T21:19:01Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "708cb28ac12ee578fa26c2b2c756e23a33a4045d4b9be7f3aa7ec8f4ce2634b2"
+  },
   "p2h26ofo8rkbm3m7901mncbpm8": {
     "google_event_id": "p2h26ofo8rkbm3m7901mncbpm8",
     "trello_card_id": "6a6d10dec2b74c03ebdba985",
@@ -2726,5 +2785,18 @@
     "email_skipped_at": "2026-11-14T09:18:29Z",
     "email_skip_reason": "reused_existing_card",
     "email_skipped_fingerprint": "259c226ae177274d40dfa6a402fb5044fcd9193564dd407dccd68c4bcd2b1714"
+  },
+  "vsde361abdg48j1j3abe46b3rs": {
+    "google_event_id": "vsde361abdg48j1j3abe46b3rs",
+    "trello_card_id": "6b170a8918270afc29b20a04",
+    "trello_card_url": "https://trello.com/c/DK5SHBUa",
+    "summary": "Recesso Ano Novo",
+    "starts_at": "2026-12-29T00:00:00+00:00",
+    "description": "",
+    "fingerprint": "935dab06602ebf0a88745df269dad9fb06cce1ee57a8dc29ebef2e55415004ba",
+    "synced_at": "2026-12-07T21:19:05Z",
+    "email_skipped_at": "2026-12-07T21:19:05Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "935dab06602ebf0a88745df269dad9fb06cce1ee57a8dc29ebef2e55415004ba"
   }
 }
