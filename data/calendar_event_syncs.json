@@ -312,6 +312,19 @@
     "email_skip_reason": "reused_existing_card",
     "email_skipped_fingerprint": "c442123e5efe8386f6c310b3c93d984682c57d1e10c280911d0cb56d78faf0c7"
   },
+  "3pfl5h9hts84ua3lmbmft5qnu8": {
+    "google_event_id": "3pfl5h9hts84ua3lmbmft5qnu8",
+    "trello_card_id": "6b213b241d44250c92ee1c46",
+    "trello_card_url": "https://trello.com/c/j2wmX7LJ",
+    "summary": "Cinema",
+    "starts_at": "2026-12-17T15:00:00-03:00",
+    "description": "",
+    "fingerprint": "f4aa200de9e18717238a572604d64cb589f571312530ebeb9641374fd0dddfbc",
+    "synced_at": "2026-12-15T13:05:45Z",
+    "email_skipped_at": "2026-12-15T13:05:45Z",
+    "email_skip_reason": "missing_client_email",
+    "email_skipped_fingerprint": "f4aa200de9e18717238a572604d64cb589f571312530ebeb9641374fd0dddfbc"
+  },
   "47jn38ai1p2cvsnqae9erdl3ao": {
     "google_event_id": "47jn38ai1p2cvsnqae9erdl3ao",
     "trello_card_id": "6a8f24d5ac49bc234f2cc47b",
@@ -475,6 +488,16 @@
     "email_skip_reason": "missing_client_email",
     "email_skipped_fingerprint": "483ed905a4f6bb201d12a573a549ffe48943d6b883c5943602824ef9fc9d2646"
   },
+  "68sj2c9kc5gmcbb66gsm4b9k74qj6b9p6gqjab9jcgp62oho6goj4p1i6o": {
+    "google_event_id": "68sj2c9kc5gmcbb66gsm4b9k74qj6b9p6gqjab9jcgp62oho6goj4p1i6o",
+    "trello_card_id": "6b213b2c36ff7f33781cb07a",
+    "trello_card_url": "https://trello.com/c/8NOOtAkn",
+    "summary": "Prata - Matheus (resp. Amanda)",
+    "starts_at": "2026-12-21T16:00:00-03:00",
+    "description": "Amanda da Silva Pimentel \n19/11/1989\n365.889.228-50\nAmandapimentell@outlook.com \nMatheus\n08/12/2026",
+    "fingerprint": "54c69f952f61a5a9b905510a2ea346e92961f35ed91261b4b536628e65ed0f4f",
+    "synced_at": "2026-12-15T13:05:50Z"
+  },
   "69j68d1ochh38b9pckojgb9k60p3cb9ockojgb9l6oo66cb565ij4c1k74": {
     "google_event_id": "69j68d1ochh38b9pckojgb9k60p3cb9ockojgb9l6oo66cb565ij4c1k74",
     "trello_card_id": "6a333684f924e3d7c7b16fd8",
@@ -530,10 +553,10 @@
     "trello_card_id": "6b0f05a990d83fc7626e42d1",
     "trello_card_url": "https://trello.com/c/1Cfn2y7F",
     "summary": "🎄 Marina 6 Meses - Nasc. 27/06/2026 (Responsável: Luana Campos Roque)",
-    "starts_at": "2026-12-19T15:30:00-03:00",
+    "starts_at": "2026-12-19T09:00:00-03:00",
     "description": "Nome: Luana Campos Roque\nModelo: Marina\nData Nascimento: 27/06/2026\nEmail: luana.fisio.life@gmail.com\nTelefone: \nTipo: Acompanhamento Mensal\nReferencias: Natal\n\nTema: \n\n\n\nOrigem: Google Forms",
-    "fingerprint": "5d1e75c627ce2de66e59681cededa217ce513108f203eb622cfa6f94361d13f4",
-    "synced_at": "2026-12-01T17:36:42Z"
+    "fingerprint": "4c07a7b69c5317b0d02c5e55ec727f0cff49259c1f95abbe1a350366ebec353a",
+    "synced_at": "2026-12-15T13:05:45Z"
   },
   "6iodfp5oe1j9qknu4ibn8iedko": {
     "google_event_id": "6iodfp5oe1j9qknu4ibn8iedko",
@@ -607,6 +630,16 @@
     "email_skipped_at": "2026-12-07T21:18:52Z",
     "email_skip_reason": "reused_existing_card",
     "email_skipped_fingerprint": "70f008d4043eeeaac1995f368790db16a7e46d71c935ae1b90b3ab29416cae81"
+  },
+  "6os34e9m6kqj2bb26tgj4b9k70r30b9pchh64bb4cgsj4p336tijcp35c4": {
+    "google_event_id": "6os34e9m6kqj2bb26tgj4b9k70r30b9pchh64bb4cgsj4p336tijcp35c4",
+    "trello_card_id": "6b213b1b503f1b64cb182ca5",
+    "trello_card_url": "https://trello.com/c/i2ucpL4x",
+    "summary": "Prata - Eliza (resp. Leyde)",
+    "starts_at": "2026-12-16T13:00:00-03:00",
+    "description": "Edileide de Lima Magalhães \n16/04/1988\n42653103893\nedileidedelima@yahoo.com.br \n(11)949840324\nLeyde.magalhaes.9\n@leydemagalhaes \n\n Cenários: Enroladinho e Lua",
+    "fingerprint": "5176f66cd990e9ce523c7bbb7b61423ec85692fd9b849bc8cf0295ebe176d244",
+    "synced_at": "2026-12-15T13:05:33Z"
   },
   "6qvkoouk0jvd5h5ifg5eum8rmk": {
     "google_event_id": "6qvkoouk0jvd5h5ifg5eum8rmk",
@@ -845,6 +878,19 @@
     "email_skipped_at": "2026-08-02T09:55:33Z",
     "email_skip_reason": "reused_existing_card",
     "email_skipped_fingerprint": "ed4959780fad2d210b7ebb5d58737596dc431207cee64a55735b3ee2eb039690"
+  },
+  "8hhcpau0jabaesdgj6uqv690mo": {
+    "google_event_id": "8hhcpau0jabaesdgj6uqv690mo",
+    "trello_card_id": "6b213b20d32c9222fc8887e9",
+    "trello_card_url": "https://trello.com/c/gSA5NDjk",
+    "summary": "Aniversário Pietra",
+    "starts_at": "2026-12-16T19:00:00-03:00",
+    "description": "",
+    "fingerprint": "09cb5d925cf115d685ed2a5a40f906158f345f52bce793f27d554a29c6e7b6c9",
+    "synced_at": "2026-12-15T13:05:37Z",
+    "email_skipped_at": "2026-12-15T13:05:37Z",
+    "email_skip_reason": "missing_client_email",
+    "email_skipped_fingerprint": "09cb5d925cf115d685ed2a5a40f906158f345f52bce793f27d554a29c6e7b6c9"
   },
   "8kthiojora1d06n3e7pn094pnk": {
     "google_event_id": "8kthiojora1d06n3e7pn094pnk",
@@ -1169,12 +1215,9 @@
     "trello_card_url": "https://trello.com/c/WDQtlOfF",
     "summary": "Prata - Gabriel (resp. DANI)",
     "starts_at": "2026-12-15T10:00:00-03:00",
-    "description": "Nome da mãe: Danielle Combertino\nData de nascimento: 29/08/1998\nCPF: 47684559800\nE-mail: daniellecombertino@gmail.com \nCelular: 11963252766\nRede social: @danicrivoi\nNome do bebê: Gabriel\nData de nascimento do bebê: 03/12/2026",
-    "fingerprint": "2d23d522e2a3b46190d17dbb112f67623188b2e82bfe7a71bc5c932464282e76",
-    "synced_at": "2026-12-07T21:18:57Z",
-    "email_skipped_at": "2026-12-07T21:18:57Z",
-    "email_skip_reason": "reused_existing_card",
-    "email_skipped_fingerprint": "2d23d522e2a3b46190d17dbb112f67623188b2e82bfe7a71bc5c932464282e76"
+    "description": "Nome da mãe: Danielle Combertino\nData de nascimento: 29/08/1998\nCPF: 47684559800\nE-mail: daniellecombertino@gmail.com \nCelular: 11963252766\nRede social: @danicrivoi\nNome do bebê: Gabriel\nData de nascimento do bebê: 03/12/2026\n\n\"Se der pode ser um mais clean assim nesses tons marrons só segurando alguns enfeites e o outro pode ser da Lua\"",
+    "fingerprint": "3f1aba49e19ac5e86c63bf270da5ead539d876192f329c422344062cdd42ac34",
+    "synced_at": "2026-12-15T13:05:27Z"
   },
   "ccjcj27n6o25uukghcetf471b0": {
     "google_event_id": "ccjcj27n6o25uukghcetf471b0",
@@ -1271,6 +1314,16 @@
     "description": "Nome: Andressa\nModelo: Natan\nData Nascimento: 20/05/2026\nEmail: Dessaleal23@gmail.com\nTelefone: 11 94359-4567\nTipo: \nReferencias: Natan 6 meses tema Obra\n\nVai pagar no dia --> 150,00\n\nOrigem: Google Forms",
     "fingerprint": "c96c85d68e3e894a79850cb8df07f57cf1b2a1022fe2455b1b9f7645e92b7f32",
     "synced_at": "2026-10-30T21:18:40Z"
+  },
+  "cgs32c9n6gpjcbb2c9j3ab9k70sjab9pccs32b9h6cr68c9g6pi3ac9h64": {
+    "google_event_id": "cgs32c9n6gpjcbb2c9j3ab9k70sjab9pccs32b9h6cr68c9g6pi3ac9h64",
+    "trello_card_id": "6b213b31c20ec5e646090fb0",
+    "trello_card_url": "https://trello.com/c/g5bnEguP",
+    "summary": "Bronze - Maria Helena (resp. Larissa)",
+    "starts_at": "2027-01-11T16:00:00-03:00",
+    "description": "Nome da mãe: Larissa Nascimento Gomes \nData de nascimento: 23/04/2002\nCPF:50889928827\nE-mail:nlarissa231@gmail.con\nCelular: 11 958254412\nRede social: laranasc \nNome do bebê: Maria Helena \nData de nascimento do bebê:02/01\n\nCenário: Poses",
+    "fingerprint": "a9ea51818e2d7bed0dfb11382aa075705626b671e6998654a9a024d1ae8ff885",
+    "synced_at": "2026-12-15T13:05:55Z"
   },
   "cgs6coj46os30b9ichi6ab9kcgom4bb168sm8bb5c8o36d3268r62e1gco": {
     "google_event_id": "cgs6coj46os30b9ichi6ab9kcgom4bb168sm8bb5c8o36d3268r62e1gco",
