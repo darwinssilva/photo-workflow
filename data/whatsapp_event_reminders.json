@@ -44,6 +44,15 @@
     "status": "skipped_missing_phone",
     "recorded_at": "2026-10-06T14:33:49Z"
   },
+  "lembre_ensaio:3pfl5h9hts84ua3lmbmft5qnu8:2026-12-17": {
+    "google_event_id": "3pfl5h9hts84ua3lmbmft5qnu8",
+    "summary": "Cinema",
+    "starts_at": "2026-12-17T15:00:00-03:00",
+    "reminder_date": "2026-12-16",
+    "target_event_date": "2026-12-17",
+    "status": "skipped_missing_phone",
+    "recorded_at": "2026-12-16T12:14:17Z"
+  },
   "lembre_ensaio:60r6cob6cgoj0b9h6opj2b9k6os30bb165i3ib9p68smcd1jccq34cb670:2026-11-14": {
     "google_event_id": "60r6cob6cgoj0b9h6opj2b9k6os30bb165i3ib9p68smcd1jccq34cb670",
     "summary": "Marina 4 Meses - Nasc. 27/06/2026 (Responsável: Luana Campos Roque)",
