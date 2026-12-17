@@ -717,18 +717,31 @@
     "email_skip_reason": "missing_client_email",
     "email_skipped_fingerprint": "a22a8d5610fe6af05650f67c52c062c54f26f474e9a96c74d40c2a5d6ee68458"
   },
+  "70rmcchn6lj62b9ic4o68b9k6koj8b9p6sqj0bb5c9hmapb264s38oj474": {
+    "google_event_id": "70rmcchn6lj62b9ic4o68b9k6koj8b9p6sqj0bb5c9hmapb264s38oj474",
+    "trello_card_id": "6b23cf1d16be95713557b2c5",
+    "trello_card_url": "https://trello.com/c/D8VpTLr0",
+    "summary": "Prata Cecília - Domicílio",
+    "starts_at": "2026-12-22T15:00:00-03:00",
+    "description": "Evelin Pereira Fernandes de Queiroz \n18/01/89\n40248795880\nvevipereira18@gmail.com \n1195248-9837\nEvelin P F Queiroz \nCecília 🩷\n07/12/26\n\nCenários: poses e detalhes",
+    "fingerprint": "e15d4598a6f2d45beae1605437b2f306ffc5e5ee73e29482bcdaaa8f47fab23c",
+    "synced_at": "2026-12-17T21:18:22Z",
+    "email_skipped_at": "2026-12-17T21:18:22Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "e15d4598a6f2d45beae1605437b2f306ffc5e5ee73e29482bcdaaa8f47fab23c"
+  },
   "71gmad1g70om6b9k74qjib9kc9ij2b9o69h66bb271im8oj3clhjgdb3cg": {
     "google_event_id": "71gmad1g70om6b9k74qjib9kc9ij2b9o69h66bb271im8oj3clhjgdb3cg",
     "trello_card_id": "6b171dd04ff6a2b6f1d8774b",
     "trello_card_url": "https://trello.com/c/rEgD6z9N",
     "summary": "Prata - Matteo (resp. Izabela)",
-    "starts_at": "2026-12-28T11:00:00-03:00",
+    "starts_at": "2026-12-26T15:30:00-03:00",
     "description": "Izabela Destri\n22/08/1990\n378.787.968-40\n11 94146-7436\n@izadestri\nMatteo Destri \nData a definir com obstetra",
-    "fingerprint": "b1a7bea98325a9761f0c1da996469a4c73c1b88d6761c28ef8b992e4f162ee69",
-    "synced_at": "2026-12-07T21:19:03Z",
-    "email_skipped_at": "2026-12-07T21:19:03Z",
-    "email_skip_reason": "reused_existing_card",
-    "email_skipped_fingerprint": "b1a7bea98325a9761f0c1da996469a4c73c1b88d6761c28ef8b992e4f162ee69"
+    "fingerprint": "0edbae011d0392998c5279755e5afe28426998e567095c0f12df83c4f1c0bbbd",
+    "synced_at": "2026-12-17T21:18:22Z",
+    "email_skipped_at": "2026-12-17T21:18:22Z",
+    "email_skip_reason": "missing_client_email",
+    "email_skipped_fingerprint": "0edbae011d0392998c5279755e5afe28426998e567095c0f12df83c4f1c0bbbd"
   },
   "72d4tmeim5p4hos27sl6gnhc80": {
     "google_event_id": "72d4tmeim5p4hos27sl6gnhc80",
@@ -806,12 +819,9 @@
     "trello_card_url": "https://trello.com/c/IG4Ep2eZ",
     "summary": "Bronze - Maria Serena (resp. Izabela)",
     "starts_at": "2026-12-21T13:30:00-03:00",
-    "description": "Nome da mãe:izabella \nData de nascimento:27/09/2006\nCPF:59423512879\nE-mail:belinha.peres@icloud.com\nCelular: 11984637471\nRede social: @izaaahz\nNome do bebê:maria serena \nData de nascimento do bebê:08/12/2026\n\nCenário:",
-    "fingerprint": "12daef964f17c0c8f98a6cdcc5b29f4505e93dcfef0602cfb191fc7b6b7cfb64",
-    "synced_at": "2026-12-16T21:18:23Z",
-    "email_skipped_at": "2026-12-16T21:18:23Z",
-    "email_skip_reason": "reused_existing_card",
-    "email_skipped_fingerprint": "12daef964f17c0c8f98a6cdcc5b29f4505e93dcfef0602cfb191fc7b6b7cfb64"
+    "description": "Nome da mãe:izabella \nData de nascimento:27/09/2006\nCPF:59423512879\nE-mail:belinha.peres@icloud.com\nCelular: 11984637471\nRede social: @izaaahz\nNome do bebê:maria serena \nData de nascimento do bebê:08/12/2026\n\nCenário: baby clean",
+    "fingerprint": "2731f6ecff569dda1b9820f860ee07dee5dcebdd622508189fa9270652178df8",
+    "synced_at": "2026-12-17T21:18:20Z"
   },
   "763701dnaqmu7hch4mhjfo8l74": {
     "google_event_id": "763701dnaqmu7hch4mhjfo8l74",
