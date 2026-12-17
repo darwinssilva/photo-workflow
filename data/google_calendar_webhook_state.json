@@ -1,11 +1,11 @@
 {
-  "channel_expiration": "1798071722000",
-  "channel_id": "3d59453c-3d6d-49dc-a7fe-3e47768df96e",
+  "channel_expiration": "1798114269000",
+  "channel_id": "9069feeb-bf04-4759-8fb2-a890e91f5743",
   "last_message_number": "818494",
   "last_notification_at": "2026-06-19T01:32:08Z",
   "last_resource_state": "exists",
   "resource_id": "Rjr3L6oGYyOcYBRx6Td6XSeu0c0",
   "resource_uri": "https://www.googleapis.com/calendar/v3/calendars/susansoaresfotografia%40gmail.com/events?alt=json",
-  "updated_at": "2026-12-17T00:22:02Z",
+  "updated_at": "2026-12-17T12:11:09Z",
   "webhook_public_url": "https://photo-workflow.onrender.com/google-calendar/webhook"
 }
