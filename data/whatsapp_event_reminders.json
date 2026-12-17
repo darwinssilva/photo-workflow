@@ -98,6 +98,15 @@
     "status": "skipped_missing_phone",
     "recorded_at": "2026-12-15T13:05:23Z"
   },
+  "lembre_ensaio:6os34e9m6kqj2bb26tgj4b9k70r30b9pchh64bb4cgsj4p336tijcp35c4:2026-12-18": {
+    "google_event_id": "6os34e9m6kqj2bb26tgj4b9k70r30b9pchh64bb4cgsj4p336tijcp35c4",
+    "summary": "Prata - Eliza (resp. Leyde)",
+    "starts_at": "2026-12-18T13:00:00-03:00",
+    "reminder_date": "2026-12-17",
+    "target_event_date": "2026-12-18",
+    "status": "skipped_missing_phone",
+    "recorded_at": "2026-12-17T12:13:17Z"
+  },
   "lembre_ensaio:6tgmceb4chim8bb374qj6b9kccp6ab9ockrj6b9i6ksjedr56li6ccr6c8:2026-08-06": {
     "google_event_id": "6tgmceb4chim8bb374qj6b9kccp6ab9ockrj6b9i6ksjedr56li6ccr6c8",
     "summary": "Consulta Stella",
