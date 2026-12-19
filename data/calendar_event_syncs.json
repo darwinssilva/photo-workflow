@@ -605,11 +605,11 @@
     "google_event_id": "6kpjgdpp64o66bb571j64b9k6dhm8b9pc9j68b9jc8o62ohn6spm8d1k64",
     "trello_card_id": "6b264be75b84e06ffa514be9",
     "trello_card_url": "https://trello.com/c/fbZBzOYD",
-    "summary": "Yuri (resp. Jozi)",
+    "summary": "Prata - Yuri (resp. Jozi)",
     "starts_at": "2026-12-26T10:00:00-03:00",
-    "description": "Joziane dos Santos Felizardo \n08.02.1991\n399.068.818-95\njozi_bela@yahoo.com.br\n11 96081-0779\nYuri\n08/11/2026",
-    "fingerprint": "99b187ef41a5bcb24f6c4b545f5515db2ab1baf6bd6a3fd2d73ed0776f51488c",
-    "synced_at": "2026-12-19T09:18:33Z"
+    "description": "Joziane dos Santos Felizardo \n08.02.1991\n399.068.818-95\njozi_bela@yahoo.com.br\n11 96081-0779\nYuri\n08/11/2026 (prematuro 7 meses, 45cm)\n\nCenários: cercadinho e harry Potter\n\n- tem fotos de inspiração",
+    "fingerprint": "2eafc5d55019aa7ce00bb50ed39bd4954e0599e3bbf48448563be23de8b7c971",
+    "synced_at": "2026-12-19T21:18:30Z"
   },
   "6kqm8c9kc8rjcbb36sojib9k74r3ib9pc8rj8b9pchim8c326gp3ce3664": {
     "google_event_id": "6kqm8c9kc8rjcbb36sojib9k74r3ib9pc8rj8b9pchim8c326gp3ce3664",
@@ -670,6 +670,19 @@
     "description": "Edileide de Lima Magalhães \n16/04/1988\n42653103893\nedileidedelima@yahoo.com.br \n(11)949840324\nLeyde.magalhaes.9\n@leydemagalhaes \n\n Cenários: Enroladinho e Lua",
     "fingerprint": "3319c470f345c516a9415be48bba8a8def71ccece83821257e9b07e416d6d1b9",
     "synced_at": "2026-12-16T21:18:19Z"
+  },
+  "6ph68p9ncpgjcb9lchi6ab9k75h3cbb26osm2bb1cco3ee9o6ssmacb1cc": {
+    "google_event_id": "6ph68p9ncpgjcb9lchi6ab9k75h3cbb26osm2bb1cco3ee9o6ssmacb1cc",
+    "trello_card_id": "6b26a653eccc58d1b40126e6",
+    "trello_card_url": "https://trello.com/c/LvnUOAJM",
+    "summary": "Prata - Liz (resp. Larissa)",
+    "starts_at": "2026-12-23T10:00:00-03:00",
+    "description": "Nome da mãe: Larissa \nData de nascimento: 11/01/95\nCPF: 89470435249\nE-mail: larysareis@hotmail.com\nCelular: 17 992336370\nRede social: @laryreis11\nNome do bebê: Liz \nData de nascimento do bebê: 09/12/26\n\nCenários:",
+    "fingerprint": "98472cabd4a147c38a5fc2ed12cf3ba318a2fad0b873d3b2bd3c2ce8f79f3db3",
+    "synced_at": "2026-12-19T21:18:29Z",
+    "email_skipped_at": "2026-12-19T21:18:29Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "98472cabd4a147c38a5fc2ed12cf3ba318a2fad0b873d3b2bd3c2ce8f79f3db3"
   },
   "6qvkoouk0jvd5h5ifg5eum8rmk": {
     "google_event_id": "6qvkoouk0jvd5h5ifg5eum8rmk",
@@ -2489,13 +2502,13 @@
     "trello_card_id": "6b170a488f12311e428d08af",
     "trello_card_url": "https://trello.com/c/lF2yY5LT",
     "summary": "Recesso Natal",
-    "starts_at": "2026-12-23T06:00:00-03:00",
+    "starts_at": "2026-12-24T06:00:00-03:00",
     "description": "",
-    "fingerprint": "708cb28ac12ee578fa26c2b2c756e23a33a4045d4b9be7f3aa7ec8f4ce2634b2",
-    "synced_at": "2026-12-07T21:19:01Z",
-    "email_skipped_at": "2026-12-07T21:19:01Z",
-    "email_skip_reason": "reused_existing_card",
-    "email_skipped_fingerprint": "708cb28ac12ee578fa26c2b2c756e23a33a4045d4b9be7f3aa7ec8f4ce2634b2"
+    "fingerprint": "88148f4bebe6d5651ed4643e9103e71abd0aa557fcc711e695a4d92043482eeb",
+    "synced_at": "2026-12-19T21:18:29Z",
+    "email_skipped_at": "2026-12-19T21:18:29Z",
+    "email_skip_reason": "missing_client_email",
+    "email_skipped_fingerprint": "88148f4bebe6d5651ed4643e9103e71abd0aa557fcc711e695a4d92043482eeb"
   },
   "p2h26ofo8rkbm3m7901mncbpm8": {
     "google_event_id": "p2h26ofo8rkbm3m7901mncbpm8",
