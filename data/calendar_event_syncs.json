@@ -2968,10 +2968,10 @@
     "summary": "Recesso Ano Novo",
     "starts_at": "2026-12-29T00:00:00+00:00",
     "description": "",
-    "fingerprint": "935dab06602ebf0a88745df269dad9fb06cce1ee57a8dc29ebef2e55415004ba",
-    "synced_at": "2026-12-07T21:19:05Z",
-    "email_skipped_at": "2026-12-07T21:19:05Z",
-    "email_skip_reason": "reused_existing_card",
-    "email_skipped_fingerprint": "935dab06602ebf0a88745df269dad9fb06cce1ee57a8dc29ebef2e55415004ba"
+    "fingerprint": "e8c4e64008c4f7f015305c0d162b75da3eeaa96678deec4cf3cc8b5d0ef2d04c",
+    "synced_at": "2026-12-24T21:18:46Z",
+    "email_skipped_at": "2026-12-24T21:18:46Z",
+    "email_skip_reason": "missing_client_email",
+    "email_skipped_fingerprint": "e8c4e64008c4f7f015305c0d162b75da3eeaa96678deec4cf3cc8b5d0ef2d04c"
   }
 }
