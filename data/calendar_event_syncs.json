@@ -1581,6 +1581,19 @@
     "email_skip_reason": "missing_client_email",
     "email_skipped_fingerprint": "52c508d855d7ad2776dc144b88a5d79f9a6083f09e202ffa81ab20d38c786db8"
   },
+  "coq62c1ocgs6cb9i68s30b9kclh38bb26sp62bb2cco68e9g6tgm8pj4c4": {
+    "google_event_id": "coq62c1ocgs6cb9i68s30b9kclh38bb26sp62bb2cco68e9g6tgm8pj4c4",
+    "trello_card_id": "6b2c6f27d61caf19488445fb",
+    "trello_card_url": "https://trello.com/c/SNbR1ZnG",
+    "summary": "Prata - Matheus (resp. Niedja)",
+    "starts_at": "2027-01-05T12:00:00-03:00",
+    "description": "Nome da mãe: Niedja Rodrigues \nData de nascimento: 25/09/1987\nCPF: 07292448496\nE-mail: niedja.santor@Gmail.com \nCelular: 11946126175\nRede social: @niedja.ro\nNome do bebê: Matheus Caetano Rodrigues \nData de nascimento do bebê: 16/12/2026",
+    "fingerprint": "7715deecd1b53fb35acc5b1a23be723c2334bcfda6515f1a2d546de39a7d4486",
+    "synced_at": "2026-12-24T09:19:03Z",
+    "email_skipped_at": "2026-12-24T09:19:03Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "7715deecd1b53fb35acc5b1a23be723c2334bcfda6515f1a2d546de39a7d4486"
+  },
   "d5udk4vvrgs2kq9hs9dmvrb7e8": {
     "google_event_id": "d5udk4vvrgs2kq9hs9dmvrb7e8",
     "trello_card_id": "6a8dc44fef6f4c3178dc3b53",
