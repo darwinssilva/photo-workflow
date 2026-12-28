@@ -718,6 +718,19 @@
     "synced_at": "2026-07-03T16:50:02Z",
     "email_notified_at": "2026-07-03T16:50:04Z"
   },
+  "6sp68dhoccs66b9i6pij6b9k68s34b9o6sq3cb9pc5ijep1ic5ij2e9p6o": {
+    "google_event_id": "6sp68dhoccs66b9i6pij6b9k68s34b9o6sq3cb9pc5ijep1ic5ij2e9p6o",
+    "trello_card_id": "6b32d00db25e1415e17cffeb",
+    "trello_card_url": "https://trello.com/c/1XQ4MXsi",
+    "summary": "Prata - Marina (resp. AYLE)",
+    "starts_at": "2027-01-06T16:00:00-03:00",
+    "description": "Aylê de Mello Gomes\n336.693.758-05\naylemll@hotmail.com\n(11) 94953-2466\nMarina de Mello Precoma \n8/12/26\n\n***Imprimir Contrato\n\nCenários:",
+    "fingerprint": "881e9cff2291574098586caeba9b8d0bc4ed9e08cb974bb9ad60eb4fccb01d66",
+    "synced_at": "2026-12-28T21:18:42Z",
+    "email_skipped_at": "2026-12-28T21:18:42Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "881e9cff2291574098586caeba9b8d0bc4ed9e08cb974bb9ad60eb4fccb01d66"
+  },
   "6spmap9icoom6b9o61gjab9kcko3ebb16gs38bb3c5hjce3474s62c9j74": {
     "google_event_id": "6spmap9icoom6b9o61gjab9kcko3ebb16gs38bb3c5hjce3474s62c9j74",
     "trello_card_id": "6a495616170015e298660574",
@@ -856,9 +869,9 @@
     "trello_card_url": "https://trello.com/c/nCmkaIHn",
     "summary": "Bronze Maria Cecília (resp. Cris)",
     "starts_at": "2026-12-28T13:00:00-03:00",
-    "description": "Nome da mãe: Cristiana Oliveira Andrade \nData de nascimento: 10/06/2004\nCPF:08839716580\nE-mail:ocristiana62@gmail.com\nCelular: 11966081954\nRede social: @criis.Oliveira_02\nNome do bebê:Maria Cecília \nData de nascimento do bebê:13/12/2026",
-    "fingerprint": "8fe639ed4adba3ab73d415d25943eac86bc359d644df18c704fed794796506c5",
-    "synced_at": "2026-12-18T21:18:55Z"
+    "description": "Nome da mãe: Cristiana Oliveira Andrade \nData de nascimento: 10/06/2004\nCPF:08839716580\nE-mail:ocristiana62@gmail.com\nCelular: 11966081954\nRede social: @criis.Oliveira_02\nNome do bebê:Maria Cecília \nData de nascimento do bebê:13/12/2026\n\nCenário: Arco floral",
+    "fingerprint": "1eb6ab30a77720218d15713d9e96c0a0cf7ee74a236ab91d081dbe2bfa2b3269",
+    "synced_at": "2026-12-28T21:18:39Z"
   },
   "75j30oj5c8pm6bb6clhjeb9k6li66bb1cos6abb46hj30d1mccojcp1k70": {
     "google_event_id": "75j30oj5c8pm6bb6clhjeb9k6li66bb1cos6abb46hj30d1mccojcp1k70",
@@ -1115,11 +1128,11 @@
     "google_event_id": "ak65hkqkr248rgl1f5f6kkafjg",
     "trello_card_id": "6a63b6a175dbc4f7112d084c",
     "trello_card_url": "https://trello.com/c/6xfFSB2t",
-    "summary": "Bronze - Esther - Nasc. 10/12/2026 (Responsável: Quesia Carina)",
-    "starts_at": "2026-12-28T16:00:00-03:00",
-    "description": "Nome: Quesia Carina\nModelo: Esther\nData Nascimento: 10/12/2026\nEmail: Quesia_sousa01@outlook.com\nTelefone: 11985207414\nTipo: Bronze\nReferencias: Ainda vai escolher\n\n** Já está pago\n\nOrigem: Google Forms",
-    "fingerprint": "4de5807b8318a4898bedfd932b0063fe4295d22c9b8b44ca6423d6506d1217cb",
-    "synced_at": "2026-12-07T21:19:03Z"
+    "summary": "Prata - Esther - Nasc. 10/12/2026 (Responsável: Quesia Carina)",
+    "starts_at": "2026-12-28T15:00:00-03:00",
+    "description": "Nome: Quesia Carina\nModelo: Esther\nData Nascimento: 10/12/2026\nEmail: Quesia_sousa01@outlook.com\nTelefone: 11985207414\nTipo: Bronze\nReferencias: Arco floral e baby clean\n\n** Já está pago\n\nOrigem: Google Forms",
+    "fingerprint": "bddbc8780731d2a1e35fb4fffd215dccf9e6d67aab46d6e11d090b90dba3008f",
+    "synced_at": "2026-12-28T21:18:40Z"
   },
   "b2v41p7hfal6fft13fulhii2es": {
     "google_event_id": "b2v41p7hfal6fft13fulhii2es",
