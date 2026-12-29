@@ -466,6 +466,19 @@
     "email_skip_reason": "reused_existing_card",
     "email_skipped_fingerprint": "2288c8ceacca4bb9a74cc3f16d3aea8a1a1a81e4ddbaed18dabfd20230c6a415"
   },
+  "64r6acpjc4omab9p65hjeb9kcdim6b9o6hh6cb9o64o6cpb361hmcp1o6c": {
+    "google_event_id": "64r6acpjc4omab9p65hjeb9kcdim6b9o6hh6cb9o64o6cpb361hmcp1o6c",
+    "trello_card_id": "6b33d1d3cb7d9a1966743d6e",
+    "trello_card_url": "https://trello.com/c/RtNAi9wO",
+    "summary": "Prata - Hadassa (resp. LANGE)",
+    "starts_at": "2027-01-05T16:00:00-03:00",
+    "description": "Nome da mãe: Igerlange \nData de nascimento: 02/05/1989\nCPF: 02239005327\nE-mail: igerlangemoraes@gmail.com\nCelular: 11949558617\nRede social: @\nNome do bebê: Hadassa \nData de nascimento do bebê: 10/12/2026",
+    "fingerprint": "0774b38b1d69313e417b5468522cdb616755a28ba11735ef6eb8e24a0ccae687",
+    "synced_at": "2026-12-29T21:18:38Z",
+    "email_skipped_at": "2026-12-29T21:18:38Z",
+    "email_skip_reason": "reused_existing_card",
+    "email_skipped_fingerprint": "0774b38b1d69313e417b5468522cdb616755a28ba11735ef6eb8e24a0ccae687"
+  },
   "65egs70kimcinb5ts2tkb4h12s": {
     "google_event_id": "65egs70kimcinb5ts2tkb4h12s",
     "trello_card_id": "6aa9c0864e3c447970387269",
@@ -619,10 +632,10 @@
     "trello_card_id": "6b264be75b84e06ffa514be9",
     "trello_card_url": "https://trello.com/c/fbZBzOYD",
     "summary": "Prata - Yuri (resp. Jozi)",
-    "starts_at": "2026-12-26T10:00:00-03:00",
+    "starts_at": "2026-12-29T11:00:00-03:00",
     "description": "Joziane dos Santos Felizardo \n08.02.1991\n399.068.818-95\njozi_bela@yahoo.com.br\n11 96081-0779\nYuri\n08/11/2026 (prematuro 7 meses, 45cm)\n\nCenários: cercadinho e harry Potter\n\n- tem fotos de inspiração",
-    "fingerprint": "2eafc5d55019aa7ce00bb50ed39bd4954e0599e3bbf48448563be23de8b7c971",
-    "synced_at": "2026-12-19T21:18:30Z"
+    "fingerprint": "026c22d55238dd3449cf63eae53868a5df4ad5262c95feeb5fed0080295cf86f",
+    "synced_at": "2026-12-29T21:18:35Z"
   },
   "6kqm8c9kc8rjcbb36sojib9k74r3ib9pc8rj8b9pchim8c326gp3ce3664": {
     "google_event_id": "6kqm8c9kc8rjcbb36sojib9k74r3ib9pc8rj8b9pchim8c326gp3ce3664",
@@ -1442,10 +1455,10 @@
     "trello_card_id": "6b213b31c20ec5e646090fb0",
     "trello_card_url": "https://trello.com/c/g5bnEguP",
     "summary": "Bronze - Maria Helena (resp. Larissa)",
-    "starts_at": "2027-01-11T16:00:00-03:00",
+    "starts_at": "2027-01-06T13:00:00-03:00",
     "description": "Nome da mãe: Larissa Nascimento Gomes \nData de nascimento: 23/04/2002\nCPF:50889928827\nE-mail:nlarissa231@gmail.con\nCelular: 11 958254412\nRede social: laranasc \nNome do bebê: Maria Helena \nData de nascimento do bebê:02/01\n\nCenário: Poses",
-    "fingerprint": "a9ea51818e2d7bed0dfb11382aa075705626b671e6998654a9a024d1ae8ff885",
-    "synced_at": "2026-12-15T13:05:55Z"
+    "fingerprint": "2711138cbfaf9f5c16d2ed89fcbd2157467c544b7e580d00dfda33fdfc329d56",
+    "synced_at": "2026-12-29T21:18:38Z"
   },
   "cgs6coj46os30b9ichi6ab9kcgom4bb168sm8bb5c8o36d3268r62e1gco": {
     "google_event_id": "cgs6coj46os30b9ichi6ab9kcgom4bb168sm8bb5c8o36d3268r62e1gco",
